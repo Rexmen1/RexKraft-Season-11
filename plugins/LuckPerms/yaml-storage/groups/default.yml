@@ -144,9 +144,6 @@ permissions:
     context:
       discordsrv:boosting: 'true'
 - displayname.Captive
-- weekend.doublerewards:
-    value: true
-    expiry: 1797811200
 - activity.boost.chance.super:
     value: true
     expiry: 1798383095
