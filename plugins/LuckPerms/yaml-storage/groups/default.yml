@@ -144,15 +144,6 @@ permissions:
     context:
       discordsrv:boosting: 'true'
 - displayname.Captive
-- activity.boost.chance.double:
-    value: true
-    expiry: 1798088153
-- jobs.boost.all.all.1:
-    value: true
-    expiry: 1798088153
-- shopguiplus.pricemodifiers.two:
-    value: true
-    expiry: 1798088153
 - activity.boost.chance.super:
     value: true
     expiry: 1798383095
