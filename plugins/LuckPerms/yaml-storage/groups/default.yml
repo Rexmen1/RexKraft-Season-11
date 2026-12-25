@@ -182,7 +182,7 @@ permissions:
     expiry: 1798397494
 - cmi.command.fly:
     value: true
-    expiry: 1798558044
+    expiry: 1798560503
 - cmi.command.point.*
 - cmi.command.ride.*
 - cmi.teleport.with.*
