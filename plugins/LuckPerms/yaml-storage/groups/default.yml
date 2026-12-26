@@ -180,6 +180,9 @@ permissions:
 - mcmmo.perks.xp.double.all:
     value: true
     expiry: 1798397494
+- weekend.doublerewards:
+    value: true
+    expiry: 1798416000
 - cmi.command.fly:
     value: true
     expiry: 1798560503
