@@ -144,6 +144,15 @@ permissions:
     context:
       discordsrv:boosting: 'true'
 - displayname.Captive
+- activity.boost.chance.double:
+    value: true
+    expiry: 1798326296
+- jobs.boost.all.all.1:
+    value: true
+    expiry: 1798326296
+- shopguiplus.pricemodifiers.two:
+    value: true
+    expiry: 1798326296
 - activity.boost.chance.super:
     value: true
     expiry: 1798383095
@@ -179,13 +188,13 @@ permissions:
     expiry: 1798383095
 - mcmmo.perks.xp.double.all:
     value: true
-    expiry: 1798397494
+    expiry: 1798401093
 - weekend.doublerewards:
     value: true
     expiry: 1798416000
 - cmi.command.fly:
     value: true
-    expiry: 1798560503
+    expiry: 1798564102
 - cmi.command.point.*
 - cmi.command.ride.*
 - cmi.teleport.with.*
