@@ -512,6 +512,7 @@ permissions:
 - crazycrates.access
 - crazycrates.menu
 - crazycrates.preview
+- crazyvouchers.redeem
 - customcommands.access.condenseall
 - custommessage.access.default
 - custommessage.access.login0
