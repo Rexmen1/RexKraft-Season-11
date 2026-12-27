@@ -144,9 +144,6 @@ permissions:
     context:
       discordsrv:boosting: 'true'
 - displayname.Captive
-- mcmmo.perks.xp.double.all:
-    value: true
-    expiry: 1798404692
 - weekend.doublerewards:
     value: true
     expiry: 1798416000
