@@ -144,39 +144,6 @@ permissions:
     context:
       discordsrv:boosting: 'true'
 - displayname.Captive
-- activity.boost.chance.super:
-    value: true
-    expiry: 1798383095
-- cmi.command.afk.kickbypass:
-    value: true
-    expiry: 1798383095
-- cmi.command.anvil:
-    value: true
-    expiry: 1798383095
-- cmi.command.ender:
-    value: true
-    expiry: 1798383095
-- cmi.command.scavenge:
-    value: true
-    expiry: 1798383095
-- jobs.boost.all.all.0.7:
-    value: true
-    expiry: 1798383095
-- shopguiplus.pricemodifiers.super:
-    value: true
-    expiry: 1798383095
-- shopguiplus.sell.all:
-    value: true
-    expiry: 1798383095
-- shopguiplus.sell.hand:
-    value: true
-    expiry: 1798383095
-- shopguiplus.sell.hand.all:
-    value: true
-    expiry: 1798383095
-- superpotion.active:
-    value: true
-    expiry: 1798383095
 - mcmmo.perks.xp.double.all:
     value: true
     expiry: 1798404692
