@@ -146,7 +146,7 @@ permissions:
 - displayname.Captive
 - cmi.command.fly:
     value: true
-    expiry: 1798576818
+    expiry: 1798579277
 - cmi.command.point.*
 - cmi.command.ride.*
 - cmi.teleport.with.*
