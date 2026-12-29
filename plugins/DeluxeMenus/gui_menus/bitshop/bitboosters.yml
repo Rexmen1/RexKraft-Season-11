@@ -123,7 +123,7 @@ items:
     - '[console] lp group default permission settemp cmi.command.fly true 1d accumulate'
     - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1 Day Fly All &ffor &a150 Bits&f.'
     - '[console] discord broadcast #1137254133758439454 **🪶 FLY DONATION! 🪶** @Notifications \n Attention everyone, %cmi_user_name% has just donated for 1 Day fly for everyone. \n Everyone can enjoy the fly for next 1 Day. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
-    - '[console] cmi broadcast &6⚡ &eAttention everyone! &6⚡ \n&a%cmi_user_name% &ehas just &adonated &efor &b1 Day of Fly &efor &aeveryone! \n&fEnjoy soaring through the skies for the next &b24 hours&f. \n&6💖 A heartfelt thank you to &a%cmi_user_name%&6 for their generous support! &fYour contribution makes our adventures even better!'
+    - '[console] cmi broadcast &6⚡ Attention everyone! ⚡ \n&b%cmi_user_name% &fhas just donated for &b1 Day of Fly &ffor everyone! \n&fEnjoy soaring through the skies for the next &b24 hours&f. \n&6💖 &fA heartfelt thank you to &b%cmi_user_name%&f for their generous support! Your contribution makes our adventures even better!'
     - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1 day fly for everyone &ffor &a150 Bits&f.'  
   '20':
     material: FEATHER
@@ -153,7 +153,7 @@ items:
     - '[console] lp group default permission settemp cmi.command.fly true 3d accumulate'
     - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3 Day Fly All &ffor &a400 Bits&f.'
     - '[console] discord broadcast #1137254133758439454 **🪶 FLY DONATION! 🪶** @Notifications \n Attention everyone, %cmi_user_name% has just donated for 3 days fly for everyone. \n Everyone can enjoy the fly for next 3 days. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
-    - '[console] cmi broadcast &6⚡ &eAttention everyone! &6⚡ \n&a%cmi_user_name% &ehas just &adonated &efor &b3 Days of Fly &efor &aeveryone! \n&fEnjoy soaring through the skies for the next &b3 days&f. \n&6💖 A heartfelt thank you to &a%cmi_user_name%&6 for their generous support! &fYour contribution makes our adventures even better!'
+    - '[console] cmi broadcast &6⚡ Attention everyone! ⚡ \n&b%cmi_user_name% &fhas just donated for &b3 Days of Fly &ffor everyone! \n&fEnjoy soaring through the skies for the next &b3 days&f. \n&6💖 &fA heartfelt thank you to &b%cmi_user_name%&f for their generous support! Your contribution makes our adventures even better!'
     - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3 days fly for everyone &ffor &a400 Bits&f.'  
   '21':
     material: FEATHER
@@ -183,7 +183,7 @@ items:
     - '[console] lp group default permission settemp cmi.command.fly true 7d accumulate'
     - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7 Day Fly All &ffor &a600 Bits&f.'
     - '[console] discord broadcast #1137254133758439454 **🪶 FLY DONATION! 🪶** @Notifications \n Attention everyone, %cmi_user_name% has just donated for 7 days fly for everyone. \n Everyone can enjoy the fly for next 7 days. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
-    - '[console] cmi broadcast &6⚡ &eAttention everyone! &6⚡ \n&a%cmi_user_name% &ehas just &adonated &efor &b7 Days of Fly &efor &aeveryone! \n&fEnjoy soaring through the skies for the next &b7 days&f. \n&6💖 A heartfelt thank you to &a%cmi_user_name%&6 for their generous support! &fYour contribution makes our adventures even better!'
+    - '[console] cmi broadcast &6⚡ Attention everyone! ⚡ \n&b%cmi_user_name% &fhas just donated for &b7 Days of Fly &ffor everyone! \n&fEnjoy soaring through the skies for the next &b7 days&f. \n&6💖 &fA heartfelt thank you to &b%cmi_user_name%&f for their generous support! Your contribution makes our adventures even better!'
     - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7 days fly for everyone &ffor &a600 Bits&f.'
   '23':
     material: GLASS_BOTTLE
@@ -241,7 +241,7 @@ items:
     - '[console] lp group default permission settemp cmi.command.ender true 24h accumulate'
     - '[console] lp group default permission settemp cmi.command.afk.kickbypass true 24h accumulate'
     - '[console] discord broadcast #1137254133758439454 **🧪 SUPER POTION FOR ALL! 🧪** @Notifications \n Big cheers to %cmi_user_name% who just donated to unlock a Super Potion Boost for **everyone**! \n Starting now, all players will enjoy a **24-hour global boost** in-game. \n Huge thanks to %cmi_user_name% for powering up the entire server — your support means the world!'
-    - '[console]  cmi broadcast &r&#8E2DE2&l🧪 &r&#9B36E2&lS&#A741E2&lU&#B34CE1&lP&#C057E1&lE&#CC62E1&lR &#D96DE1&lP&#E578E0&lO&#F183E0&lT&#FE8EE0&lI&#FF9BEB&lO&#FFA3F2&lN #8E2DE2&lA&#9B36E2&lC&#A741E2&lT&#B34CE1&lI&#C057E1&lV&#CC62E1&lA&#D96DE1&lT&#E578E0&lE&#F183E0&lD!     &r&#FFFFFF %cmi_user_name% &r&#FFD700has activated a &#FF66CCSuper Potion Boost&r&#FFD700 for &r&#ADFF2Feveryone&r&#FFD700!     &r&#7FFFD4Enjoy 24 hours of powerful buffs in-game — thanks to this amazing support!'
+    - '[console] cmi broadcast &6&l🧪 SUPER POTION ACTIVATED! \n&b%cmi_user_name% &fhas activated a &bSuper Potion Boost &ffor everyone! \n&fEnjoy &b24 hours&f of powerful buffs in-game, thanks to this amazing support!'
     - '[console] bitssuperpotion'
   '24':
     material: GLASS_BOTTLE
@@ -299,7 +299,7 @@ items:
     - '[console] lp group default permission settemp cmi.command.ender true 3d accumulate'
     - '[console] lp group default permission settemp cmi.command.afk.kickbypass true 3d accumulate'
     - '[console] discord broadcast #1137254133758439454 **🧪 SUPER POTION FOR ALL! 🧪** @Notifications \n Big cheers to %cmi_user_name% who just donated to unlock a Super Potion Boost for **everyone**! \n Starting now, all players will enjoy a **3-day global boost** in-game. \n Huge thanks to %cmi_user_name% for powering up the entire server — your support means the world!'
-    - '[console]  cmi broadcast &r&#8E2DE2&l🧪 &r&#9B36E2&lS&#A741E2&lU&#B34CE1&lP&#C057E1&lE&#CC62E1&lR &#D96DE1&lP&#E578E0&lO&#F183E0&lT&#FE8EE0&lI&#FF9BEB&lO&#FFA3F2&lN #8E2DE2&lA&#9B36E2&lC&#A741E2&lT&#B34CE1&lI&#C057E1&lV&#CC62E1&lA&#D96DE1&lT&#E578E0&lE&#F183E0&lD!     &r&#FFFFFF %cmi_user_name% &r&#FFD700has activated a &#FF66CCSuper Potion Boost&r&#FFD700 for &r&#ADFF2Feveryone&r&#FFD700!     &r&#7FFFD4Enjoy 3 days of powerful buffs in-game — thanks to this amazing support!'
+    - '[console]  cmi broadcast &6&l🧪 SUPER POTION ACTIVATED! \n&b%cmi_user_name% &fhas activated a &bSuper Potion Boost &ffor everyone! \n&fEnjoy &b3 days&f of powerful buffs in-game, thanks to this amazing support!'
     - '[console] bitssuperpotion'
   '25':
     material: GLASS_BOTTLE
@@ -357,7 +357,7 @@ items:
     - '[console] lp group default permission settemp cmi.command.ender true 7d accumulate'
     - '[console] lp group default permission settemp cmi.command.afk.kickbypass true 7d accumulate'
     - '[console] discord broadcast #1137254133758439454 **🧪 SUPER POTION FOR ALL! 🧪** @Notifications \n Big cheers to %cmi_user_name% who just donated to unlock a Super Potion Boost for **everyone**! \n Starting now, all players will enjoy a **7-day global boost** in-game. \n Huge thanks to %cmi_user_name% for powering up the entire server — your support means the world!'
-    - '[console]  cmi broadcast &r&#8E2DE2&l🧪 &r&#9B36E2&lS&#A741E2&lU&#B34CE1&lP&#C057E1&lE&#CC62E1&lR &#D96DE1&lP&#E578E0&lO&#F183E0&lT&#FE8EE0&lI&#FF9BEB&lO&#FFA3F2&lN #8E2DE2&lA&#9B36E2&lC&#A741E2&lT&#B34CE1&lI&#C057E1&lV&#CC62E1&lA&#D96DE1&lT&#E578E0&lE&#F183E0&lD!     &r&#FFFFFF %cmi_user_name% &r&#FFD700has activated a &#FF66CCSuper Potion Boost&r&#FFD700 for &r&#ADFF2Feveryone&r&#FFD700!     &r&#7FFFD4Enjoy 7 days of powerful buffs in-game — thanks to this amazing support!'
+    - '[console]  cmi broadcast &6&l🧪 SUPER POTION ACTIVATED! \n&b%cmi_user_name% &fhas activated a &bSuper Potion Boost &ffor everyone! \n&fEnjoy &b7 days&f of powerful buffs in-game, thanks to this amazing support!'
     - '[console] bitssuperpotion'
 # '32':
 #   material: TRIPWIRE_HOOK
@@ -488,7 +488,7 @@ items:
     #- '[console] voucher give droppartykeys 1 %cmi_user_name%'
     - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought a &dDrop Party Pack &ffor &a300 Bits&f.'
     - '[console] discord broadcast #1137254133758439454 **🎁 DROP PARTY PACK DONATION! 🎁** @Notifications \n Huge shoutout to %cmi_user_name% for donating a Drop Party Pack! \n A massive drop full of rewards has been added to the next Saturday Event. \n Thank you, %cmi_user_name%, for making the community experience even more exciting!'
-    - '[console] cmi broadcast &6&l🎉 Community Purchase 🎉\n&a%cmi_user_name% &fjust purchased a &dDrop Party Package&f! &7Thank you for helping keep RexKraft growing.'
+    - '[console] cmi broadcast &6&l🎉 Community Purchase 🎉\n&b%cmi_user_name% &fjust purchased a &bDrop Party Package&f! &fThank you for helping keep RexKraft growing.'
 #    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought a &dDrop Party Pack &ffor &a400 Bits&f. Everyone will enjoy it during the next Saturday event!'
 
 #  '33':
