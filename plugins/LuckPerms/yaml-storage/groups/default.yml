@@ -144,9 +144,6 @@ permissions:
     context:
       discordsrv:boosting: 'true'
 - displayname.Captive
-- activity.boost.amount.tenth:
-    value: true
-    expiry: 1798585272
 - activity.boost.chance.double:
     value: true
     expiry: 1798588255
