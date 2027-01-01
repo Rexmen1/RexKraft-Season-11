@@ -13,10 +13,10 @@ GriefPrevention:
     Spawn: -1
   Claims:
     Mode:
-      dragon: Disabled
-      res_end: Disabled
-      res_world: Disabled
       res_nether: Disabled
+      dragon: Disabled
+      res_world: Disabled
+      res_end: Disabled
       Spawn: Disabled
       forgehaven: Survival
       world: Survival
