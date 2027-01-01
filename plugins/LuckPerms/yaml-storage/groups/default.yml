@@ -146,7 +146,7 @@ permissions:
 - displayname.Captive
 - cmi.command.fly:
     value: true
-    expiry: 1799235308
+    expiry: 1799237767
 - activity.boost.chance.super:
     value: true
     expiry: 1799373684
