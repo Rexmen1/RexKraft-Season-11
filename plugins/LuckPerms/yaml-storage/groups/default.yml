@@ -147,6 +147,42 @@ permissions:
 - cmi.command.fly:
     value: true
     expiry: 1799235308
+- activity.boost.chance.super:
+    value: true
+    expiry: 1799373684
+- cmi.command.afk.kickbypass:
+    value: true
+    expiry: 1799373684
+- cmi.command.anvil:
+    value: true
+    expiry: 1799373684
+- cmi.command.ender:
+    value: true
+    expiry: 1799373684
+- cmi.command.scavenge:
+    value: true
+    expiry: 1799373684
+- jobs.boost.all.all.0.7:
+    value: true
+    expiry: 1799373684
+- mcmmo.perks.xp.double.all:
+    value: true
+    expiry: 1799373684
+- shopguiplus.pricemodifiers.super:
+    value: true
+    expiry: 1799373684
+- shopguiplus.sell.all:
+    value: true
+    expiry: 1799373684
+- shopguiplus.sell.hand:
+    value: true
+    expiry: 1799373684
+- shopguiplus.sell.hand.all:
+    value: true
+    expiry: 1799373684
+- superpotion.active:
+    value: true
+    expiry: 1799373684
 - cmi.command.point.*
 - cmi.command.ride.*
 - cmi.teleport.with.*
