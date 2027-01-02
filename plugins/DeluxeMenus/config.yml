@@ -47,74 +47,73 @@ gui_menus:
   #  globaltracker:
   #    file: tracker/globaltracker.yml
   stones:
-    file: stones.yml
-  # merge:
-  # file: merge.yml
-  #  advancements1:
-  #    file: advancements/advancements1.yml
-  #  advancements2:
-  #    file: advancements/advancements2.yml
-  #  advancements3:
-  #    file: advancements/advancements3.yml
-  #  fishingrods:
-  #    file: skins/fishingrods.yml
-  #  pickaxe:
-  #    file: skins/pickaxe.yml
-  #  shovel:
-  #    file: skins/shovel.yml
-  #  sword:
-  #    file: skins/sword.yml
-  #  axe:
-  #    file: skins/axe.yml
-  #  hoe:
-  #    file: skins/hoe.yml
-  #  bow:
-  #    file: skins/bow.yml
-  #  crossbow:
-  #    file: skins/crossbow.yml
-  #  shield:
-  #    file: skins/shield.yml
-  #  skins:
-  #    file: skins/skins.yml
-  #  helmet:
-  #    file: skins/helmet.yml
-  #  chestplate:
-  #    file: skins/chestplate.yml
-  #  leggings:
-  #    file: skins/leggings.yml
-  #  boots:
-  #    file: skins/boots.yml
-  #  elytra:
-  #    file: skins/elytra.yml
-  #  wolf_armor:
-  #    file: skins/wolf_armor.yml
-  #  horse_armor:
-  #    file: skins/horse_armor.yml
-  # leaderboard:
-  # file: leaderboard.yml
-  # crateblacklist:
-  # file: crateblacklist.yml
- #bitranks:
- #  file: bitshop/bitranks.yml
- #bitranksupgrades:
- #  file: bitshop/bitranksupgrades.yml
- #bitbattlepass:
- #  file: bitshop/bitbattlepass.yml
- #bitunbtools:
- #  file: bitshop/bitunbtools.yml
- #bitcrates:
- #  file: bitshop/bitcrates.yml
- #bitothers:
- #  file: bitshop/bitothers.yml
- #bitkits:
- #  file: bitshop/bitkits.yml
- #bitboosters:
- #  file: bitshop/bitboosters.yml
- #bitdisguises:
- #  file: bitshop/bitdisguises.yml
- #bitdisguises2:
- #  file: bitshop/bitdisguises2.yml
- #bitdisguises3:
+    # merge:
+    # file: merge.yml
+    #  advancements1:
+    #    file: advancements/advancements1.yml
+    #  advancements2:
+    #    file: advancements/advancements2.yml
+    #  advancements3:
+    #    file: advancements/advancements3.yml
+    #  fishingrods:
+    #    file: skins/fishingrods.yml
+    #  pickaxe:
+    #    file: skins/pickaxe.yml
+    #  shovel:
+    #    file: skins/shovel.yml
+    #  sword:
+    #    file: skins/sword.yml
+    #  axe:
+    #    file: skins/axe.yml
+    #  hoe:
+    #    file: skins/hoe.yml
+    #  bow:
+    #    file: skins/bow.yml
+    #  crossbow:
+    #    file: skins/crossbow.yml
+    #  shield:
+    #    file: skins/shield.yml
+    #  skins:
+    #    file: skins/skins.yml
+    #  helmet:
+    #    file: skins/helmet.yml
+    #  chestplate:
+    #    file: skins/chestplate.yml
+    #  leggings:
+    #    file: skins/leggings.yml
+    #  boots:
+    #    file: skins/boots.yml
+    #  elytra:
+    #    file: skins/elytra.yml
+    #  wolf_armor:
+    #    file: skins/wolf_armor.yml
+    #  horse_armor:
+    #    file: skins/horse_armor.yml
+    # leaderboard:
+    # file: leaderboard.yml
+    # crateblacklist:
+    # file: crateblacklist.yml
+    # bitranks:
+    #  file: bitshop/bitranks.yml
+    # bitranksupgrades:
+    #  file: bitshop/bitranksupgrades.yml
+    # bitbattlepass:
+    #  file: bitshop/bitbattlepass.yml
+    # bitunbtools:
+    #  file: bitshop/bitunbtools.yml
+    # bitcrates:
+    #  file: bitshop/bitcrates.yml
+    # bitothers:
+    #  file: bitshop/bitothers.yml
+    # bitkits:
+    #  file: bitshop/bitkits.yml
+    # bitboosters:
+    #  file: bitshop/bitboosters.yml
+    # bitdisguises:
+    #  file: bitshop/bitdisguises.yml
+    # bitdisguises2:
+    #  file: bitshop/bitdisguises2.yml
+    # bitdisguises3:
     file: bitshop/bitdisguises3.yml
   # playtime:
   # file: playtime.yml
