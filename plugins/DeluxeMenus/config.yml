@@ -94,27 +94,27 @@ gui_menus:
   # file: leaderboard.yml
   # crateblacklist:
   # file: crateblacklist.yml
-  bitranks:
-    file: bitshop/bitranks.yml
-  bitranksupgrades:
-    file: bitshop/bitranksupgrades.yml
-  bitbattlepass:
-    file: bitshop/bitbattlepass.yml
-  bitunbtools:
-    file: bitshop/bitunbtools.yml
-  bitcrates:
-    file: bitshop/bitcrates.yml
-  bitothers:
-    file: bitshop/bitothers.yml
-  bitkits:
-    file: bitshop/bitkits.yml
-  bitboosters:
-    file: bitshop/bitboosters.yml
-  bitdisguises:
-    file: bitshop/bitdisguises.yml
-  bitdisguises2:
-    file: bitshop/bitdisguises2.yml
-  bitdisguises3:
+ #bitranks:
+ #  file: bitshop/bitranks.yml
+ #bitranksupgrades:
+ #  file: bitshop/bitranksupgrades.yml
+ #bitbattlepass:
+ #  file: bitshop/bitbattlepass.yml
+ #bitunbtools:
+ #  file: bitshop/bitunbtools.yml
+ #bitcrates:
+ #  file: bitshop/bitcrates.yml
+ #bitothers:
+ #  file: bitshop/bitothers.yml
+ #bitkits:
+ #  file: bitshop/bitkits.yml
+ #bitboosters:
+ #  file: bitshop/bitboosters.yml
+ #bitdisguises:
+ #  file: bitshop/bitdisguises.yml
+ #bitdisguises2:
+ #  file: bitshop/bitdisguises2.yml
+ #bitdisguises3:
     file: bitshop/bitdisguises3.yml
   # playtime:
   # file: playtime.yml
