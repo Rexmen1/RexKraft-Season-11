@@ -144,6 +144,9 @@ permissions:
     context:
       discordsrv:boosting: 'true'
 - displayname.Captive
+- weekend.doublerewards:
+    value: true
+    expiry: 1799020800
 - cmi.command.fly:
     value: true
     expiry: 1799237767
