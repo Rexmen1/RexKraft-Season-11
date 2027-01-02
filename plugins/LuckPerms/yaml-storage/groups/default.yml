@@ -149,7 +149,7 @@ permissions:
     expiry: 1799020800
 - cmi.command.fly:
     value: true
-    expiry: 1799237767
+    expiry: 1799240826
 - activity.boost.chance.super:
     value: true
     expiry: 1799373684
